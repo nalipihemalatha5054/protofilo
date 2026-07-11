@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspiring Software Developer | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of a fresher software developer passionate about web development, cloud computing, and problem solving.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Dev<span>Portfolio</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <h3 class="greeting reveal">Hello, World! I am</h3>
+            <h1 class="name reveal">Nalipi Hemalatha</h1> <!-- Placeholder name -->
+            <h2 class="title reveal">I'm a <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p class="description reveal">
+                A passionate fresher dedicated to crafting beautiful, high-performance web applications.
+                I thrive on solving complex problems and am constantly learning new technologies in Cloud and JavaScript
+                ecosystems.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://drive.google.com/file/d/1-tAKlLNl-joISQK7y8NSAyRonKnepOFu/view?usp=drivesdk"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Resume <i
+                        class="fas fa-download"></i></a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-text glass-card">
+                    <h3>Professional Summary</h3>
+                    <p>I am an enthusiastic and detail-oriented aspiring software developer with a strong foundation in
+                        modern web technologies. As a recent graduate, I've spent my academic career building a solid
+                        understanding of software engineering principles and hands-on experience with HTML, CSS,
+                        JavaScript, Python, and SQL.</p>
+                    <p>My core focus is on creating responsive, user-friendly interfaces while understanding the backend
+                        logic that powers them. I am highly motivated to expand my skill set, currently diving deep into
+                        React for frontend architecture and exploring Cloud Technologies to build scalable applications.
+                    </p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="info-title">Status:</span>
+                            <span class="info-value">Available for Hire</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-title">Focus:</span>
+                            <span class="info-value">Full Stack Web Dev</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-title">Interests:</span>
+                            <span class="info-value">Cloud Computing,SQL,analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section bg-alt">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Technical Skills</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- HTML -->
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-header">
+                        <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                        <h3>HTML5</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="90%"></div>
+                    </div>
+                </div>
+                <!-- CSS -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="skill-header">
+                        <i class="fab fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                        <h3>CSS3</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="85%"></div>
+                    </div>
+                </div>
+                <!-- JavaScript -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.2s;">
+                    <div class="skill-header">
+                        <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                        <h3>Basis of JavaScript and Java</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="80%"></div>
+                    </div>
+                </div>
+                <!-- Python -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.3s;">
+                    <div class="skill-header">
+                        <i class="fab fa-python skill-icon" style="color: #3776AB;"></i>
+                        <h3>Python</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="75%"></div>
+                    </div>
+                </div>
+                <!-- SQL -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.4s;">
+                    <div class="skill-header">
+                        <i class="fas fa-database skill-icon" style="color: #336791;"></i>
+                        <h3>SQL</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="70%"></div>
+                    </div>
+                </div>
+                <!-- Git -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.5s;">
+                    <div class="skill-header">
+                        <i class="fab fa-git-alt skill-icon" style="color: #F05032;"></i>
+                        <h3>Git & GitHub</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="85%"></div>
+                    </div>
+                </div>
+                <!-- Cloud -->
+                <div class="skill-card glass-card reveal" style="transition-delay: 0.6s;">
+                    <div class="skill-header">
+                        <i class="fas fa-cloud skill-icon" style="color: #FF9900;"></i>
+                        <h3>Cloud Basics</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="60%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="data">Data/AI</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal project-item" data-category="data web">
+                    <div class="project-img">
+                        <img src="assets/carbon_tracker.png" alt="Cloud-Enabled Disaster Relief System">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                    class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Disaster Relief System</h3>
+                        <div class="tech-stack">
+                            <span>Python/FastAPI</span>
+                            <span>React.js</span>
+                            <span>Machine Learning</span>
+                            <span>Cloud</span>
+                        </div>
+                        <p>A cloud-based platform connecting victims, volunteers, and agencies in real-time. Features
+                            GPS volunteer matching, inventory tracking, and Machine Learning for resource prediction and
+                            request prioritization.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal project-item" data-category="web">
+                    <div class="project-img">
+                        <img src="assets/employee_system.png" alt="Employee Management System">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                    class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Employee Management System</h3>
+                        <div class="tech-stack">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>SQL Database</span>
+                        </div>
+                        <p>A comprehensive system handling employee data with full CRUD operations. Integrated with a
+                            robust SQL database, it features advanced search and filtering capabilities for efficient
+                            workforce management.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal project-item" data-category="web">
+                    <div class="project-img">
+                        <img src="assets/portfolio_site.png" alt="Personal Portfolio Website">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                    class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Interactive Portfolio Website</h3>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Vanilla JS</span>
+                        </div>
+                        <p>A modern, responsive personal portfolio designed to showcase skills and projects. Features
+                            custom glassmorphism UI, smooth scroll animations, a typing effect, and automated GitHub
+                            Pages deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section bg-alt">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Education & Certifications</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="edu-cert-container">
+                <div class="timeline reveal">
+                    <h3 class="timeline-title"><i class="fas fa-graduation-cap"></i> Academic Journey</h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h4>Bachelor of Technology in Computer Science with specialization in cloud computing</h4>
+                            <h5>Siddharth Institute of Engineering and Technology</h5>
+                            <span class="timeline-date">2022 - 2026</span>
+                            <p><strong>Grade:</strong> 85%</p>
+                            <p>Core coursework in Data Structures, Algorithms, Web Development, Database Management
+                                Systems, and Software Engineering.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h4>Intermediate Education</h4>
+                            <h5>Vignana Suma Junior College</h5>
+                            <span class="timeline-date">2020 - 2022</span>
+                            <p><strong>Grade:</strong> 69.9%</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h4>High School</h4>
+                            <h5>Z.P.H.S Pedakantipalli High School</h5>
+                            <span class="timeline-date">2018 - 2020</span>
+                            <p><strong>Grade:</strong> 93.3%</p>
+                            <p>Focus on Mathematics and general science.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certifications reveal">
+                    <h3 class="timeline-title"><i class="fas fa-certificate"></i> Certifications</h3>
+                    <div class="cert-grid">
+                        <div class="cert-card glass-card">
+                            <i class="fab fa-python cert-icon"></i>
+                            <h4>Python Full Stack Workshop</h4>
+                            <span>ThinkChamp</span>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <i class="fab fa-java cert-icon"></i>
+                            <h4>Java Full Stack Workshop</h4>
+                            <span>ThinkChamp</span>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <i class="fas fa-file-excel cert-icon"></i>
+                            <h4>Excel Workshop & NPTEL: Java, Joy of Computing (Python)</h4>
+                            <span>NPTEL / Others</span>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <i class="fab fa-html5 cert-icon"></i>
+                            <h4>IKC: Front-End Development</h4>
+                            <span>IKC</span>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <i class="fab fa-aws cert-icon"></i>
+                            <h4>AWS: Inspire AI</h4>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Paper Section -->
+    <section id="research" class="section bg-alt">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Research & Publications</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-text glass-card" style="max-width: 900px;">
+                    <h3>IEEE International Conference on AI Engineering and Innovation</h3>
+                    <h4 style="color: var(--accent-primary); margin-bottom: 1rem;">“Implementation of Edge Intelligent
+                        Deep Learning Approach for Management and Prediction of Disasters (IDLAPD) using Social Media
+                        Dataset.”</h4>
+                    <p>This research focuses on developing an AI-powered disaster prediction and management system using
+                        Deep Learning and Edge Intelligence technologies. The system analyzes social media datasets in
+                        real time to identify disaster-related information and predict emergencies more efficiently.</p>
+                    <p>By combining artificial intelligence with edge computing, the proposed approach improves response
+                        speed, reduces processing delay, and supports better disaster management and decision-making
+                        during critical situations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-container reveal">
+                <div class="contact-info glass-card">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm currently looking for new opportunities as a software developer. Whether you have a question
+                        or just want to say hi, I'll try my best to get back to you!</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nalipihema@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Chittor,Andhra Pradhesh</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/nalipi-hema-latha-928735307" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/nalipihemalatha5054" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.naukri.com/mnjuser/profile?id=&altresid" target="_blank"
+                            rel="noopener noreferrer" aria-label="Naukri"><i class="fas fa-briefcase"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" action="https://formsubmit.co/nalipihema@gmail.com" method="POST">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New message from your Portfolio!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="_subject" required placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Nalipi Hemalatha. All rights reserved.</p>
+            <p class="made-with">Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
